@@ -4,7 +4,7 @@
   "metadata": {
     "colab": {
       "provenance": [],
-      "authorship_tag": "ABX9TyMm9aXTkZSbhOslEc9O3zwE",
+      "authorship_tag": "ABX9TyPl68Wp39FQFvUzVJ98oa9p",
       "include_colab_link": true
     },
     "kernelspec": {
@@ -28,44 +28,12 @@
     },
     {
       "cell_type": "code",
-      "execution_count": 3,
+      "execution_count": null,
       "metadata": {
-        "colab": {
-          "base_uri": "https://localhost:8080/"
-        },
-        "id": "IuM_SEKy7afd",
-        "outputId": "10d162f5-d222-4699-a62a-d763d518aa0e"
+        "id": "IuM_SEKy7afd"
       },
-      "outputs": [
-        {
-          "output_type": "stream",
-          "name": "stdout",
-          "text": [
-            "Final Hypothesis: ['High', 'More', '?', '?']\n"
-          ]
-        }
-      ],
-      "source": [
-        "data = [\n",
-        "    ['High', 'More', 'Completed', 'Good', 'Yes'],\n",
-        "    ['High', 'More', 'Completed', 'Poor', 'Yes'],\n",
-        "    ['Low', 'Less', 'Not Completed', 'Poor', 'No'],\n",
-        "    ['High', 'More', 'Not Completed', 'Good', 'Yes'],\n",
-        "    ['Low', 'More', 'Completed', 'Good', 'No']\n",
-        "]\n",
-        "\n",
-        "hypothesis = ['Ø'] * 4\n",
-        "\n",
-        "for row in data:\n",
-        "    if row[-1] == 'Yes':\n",
-        "        for i in range(4):\n",
-        "            if hypothesis[i] == 'Ø':\n",
-        "                hypothesis[i] = row[i]\n",
-        "            elif hypothesis[i] != row[i]:\n",
-        "                hypothesis[i] = '?'\n",
-        "\n",
-        "print(\"Final Hypothesis:\", hypothesis)"
-      ]
+      "outputs": [],
+      "source": []
     },
     {
       "cell_type": "code",
